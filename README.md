@@ -123,10 +123,6 @@ Some features I would like to add in the future include:
 
 The project is still under development. The main features, including transaction management, balance calculations, monthly budgets, and automated tests, are implemented. I plan to continue improving the application and adding features over time.
 
-## Author
+r
 
-Shaune Makhubele
 
-GitHub: https://github.com/shaunemakhubele
-
-A personal project built to develop my skills in Python, Flask, database management, and software testing.
